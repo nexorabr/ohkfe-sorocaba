@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>OHKFÉ Cafeteria · Sorocaba</title>
+<meta name="description" content="OHKFÉ Cafeteria em Sorocaba: cafés, pães e salgados na tábua. Monte seu pedido e envie no WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--noite:#141110;--ouro:#f2b61c;--ouro2:#8a5d00;--madeira:#d8b98d;--cacau:#3a2417;--creme:#fbf4e6;--tx:#2a1c13;--m:22px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font:400 17px/1.55 Outfit,sans-serif;color:var(--tx);background:var(--creme)}
+img{display:block;max-width:100%;height:auto}
+.pic{overflow:hidden}
+.pic img{width:100%;height:100%;object-fit:cover}
+h1,h2,h3{font-family:Gloock,serif;font-weight:400;line-height:1.05}
+section{padding:72px var(--m)}
+.w{max-width:1120px;margin:0 auto}
+.rot{font:600 12px/1 Outfit;letter-spacing:.18em;text-transform:uppercase;color:var(--ouro2);margin-bottom:14px}
+.esc .rot{color:var(--ouro)}
+.btn{display:inline-block;background:var(--ouro);color:var(--noite);font:600 16px/1 Outfit;padding:18px 26px;border:2px solid var(--noite);box-shadow:5px 5px 0 var(--noite);text-decoration:none;cursor:pointer}
+.esc .btn{border-color:var(--ouro);box-shadow:5px 5px 0 #000}
+.btn.v{background:transparent;color:var(--creme);border-color:var(--creme);box-shadow:none}
+.esc{background:var(--noite);color:var(--creme)}
+nav{position:sticky;top:0;z-index:20;background:var(--noite);border-bottom:3px solid var(--ouro);display:flex;justify-content:space-between;align-items:center;padding:12px var(--m)}
+nav b{font:400 22px Gloock;color:var(--ouro);letter-spacing:.04em}
+nav a{color:var(--noite);background:var(--ouro);font:600 14px Outfit;padding:10px 16px;text-decoration:none}
+/* topo */
+.hero{background:var(--noite);padding:0;color:var(--creme)}
+.hero .pic{aspect-ratio:4/3.2}
+.hero .tx{padding:40px var(--m) 56px}
+.hero h1{font-size:clamp(46px,13vw,92px);color:var(--creme)}
+.hero h1 em{font-style:normal;color:var(--ouro)}
+.hero p{margin:18px 0 28px;max-width:30em;color:#e9dfcd}
+.hero .bt{display:flex;gap:16px;flex-wrap:wrap}
+.faixa{background:var(--ouro);color:var(--noite);padding:22px var(--m);text-align:center;font:600 18px/1.3 Outfit}
+.faixa b{font:400 34px Gloock;margin-right:8px;vertical-align:-3px}
+/* vitrine */
+.vit h2,.casa h2,.gal h2,.dep h2,.ped h2,.duv h2,.hor h2{font-size:clamp(34px,9vw,60px);margin-bottom:12px}
+.vit .sub{max-width:34em;margin-bottom:36px}
+.cards{display:grid;grid-template-columns:minmax(0,1fr);gap:34px}
+.card{background:#fff;border:2px solid var(--noite);box-shadow:8px 8px 0 var(--ouro);min-width:0}
+.card .pic{aspect-ratio:4/3.3;border-bottom:2px solid var(--noite)}
+.card .in{padding:20px 22px 24px}
+.card h3{font-size:28px;margin-bottom:6px}
+.card p{font-size:16px;margin-bottom:18px;color:#5a4636}
+.card .btn{font-size:15px;padding:15px 20px;box-shadow:4px 4px 0 var(--noite)}
+.n{font:600 12px Outfit;letter-spacing:.16em;color:var(--ouro2);margin-bottom:8px}
+/* casa */
+.casa .w{display:grid;gap:30px;grid-template-columns:minmax(0,1fr)}
+.casa .pic{aspect-ratio:4/3.3}
+.casa .pic.f{aspect-ratio:1/1.05}
+.casa p{max-width:32em}
+.frase{background:var(--ouro);padding:64px var(--m);text-align:center}
+.frase p{font:400 clamp(28px,7.4vw,56px)/1.12 Gloock;max-width:20em;margin:0 auto;color:var(--noite)}
+/* galeria */
+.gal .g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:28px}
+.gal .pic{aspect-ratio:1/1.15;border:2px solid var(--noite)}
+.gal .pic.l{grid-column:1/-1;aspect-ratio:16/10}
+/* depoimentos */
+.dep .l{display:grid;gap:22px;margin-top:30px;grid-template-columns:minmax(0,1fr)}
+.dep blockquote{border:2px solid var(--ouro);padding:26px 24px;font-size:18px;line-height:1.5;white-space:pre-line}
+.dep cite{display:block;margin-top:16px;font:600 14px Outfit;color:var(--ouro);font-style:normal;letter-spacing:.04em}
+.est{color:var(--ouro);letter-spacing:.2em;margin-bottom:10px;font-size:18px}
+/* pedido */
+.ped form{background:#fff;border:2px solid var(--noite);box-shadow:8px 8px 0 var(--ouro);padding:26px 22px;margin-top:26px;max-width:640px}
+.ped fieldset{border:0;padding:0;min-width:0}
+.ped legend{font:400 24px Gloock;margin-bottom:14px}
+.ped fieldset label{display:block;padding:15px 16px;border:2px solid #d9cbb4;margin-bottom:10px;font-weight:500;cursor:pointer}
+.ped fieldset label input{margin-right:12px;accent-color:var(--noite);width:18px;height:18px;vertical-align:-3px}
+.ped fieldset label:has(input[type=checkbox]:checked){background:var(--noite);color:var(--ouro);border-color:var(--noite)}
+.ped fieldset label:has(:focus-visible){outline:3px solid var(--ouro2);outline-offset:2px}
+.ped form>label{display:block;font-weight:600;margin:20px 0 8px}
+.ped input[type=text]{width:100%;padding:15px;border:2px solid #d9cbb4;font:inherit;background:var(--creme)}
+.ped [data-msg]{margin:18px 0;padding:16px;background:var(--creme);border-left:5px solid var(--ouro);font-size:15px}
+.ped .btn{width:100%;text-align:center}
+/* duvidas */
+.duv details{border-top:2px solid var(--ouro);padding:20px 0}
+.duv details:last-child{border-bottom:2px solid var(--ouro)}
+.duv summary{font:400 22px/1.2 Gloock;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.duv summary::after{content:"+";color:var(--ouro)}
+.duv details[open] summary::after{content:"\2212"}
+.duv details p{margin-top:12px;color:#e9dfcd}
+.duv .l{margin-top:28px;max-width:720px}
+/* horario */
+.hor .w{display:grid;gap:34px;grid-template-columns:minmax(0,1fr)}
+.hor table{border-collapse:collapse;width:100%;max-width:460px}
+.hor td{padding:14px 0;border-bottom:2px solid var(--noite);font-weight:500}
+.hor td+td{text-align:right}
+.hor tr.fc td{color:#8a7a68}
+.hor address{font-style:normal;margin:10px 0 24px}
+footer{background:var(--noite);color:#bfae93;padding:34px var(--m) 130px;text-align:center;font-size:14px}
+footer b{display:block;font:400 26px Gloock;color:var(--ouro);margin-bottom:6px}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:30;text-align:center;background:var(--ouro);color:var(--noite);font:600 17px Outfit;padding:17px;border:2px solid var(--noite);box-shadow:4px 4px 0 var(--noite);text-decoration:none;transform:translateY(170%);transition:transform .35s}
+.fixo.on{transform:none}
+@media(min-width:860px){
+ section{padding:110px 40px}
+ nav,.faixa{padding-left:40px;padding-right:40px}
+ .hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);min-height:640px}
+ .hero .pic{aspect-ratio:auto;grid-column:1;grid-row:1}
+ .hero .tx{grid-column:2;grid-row:1;align-self:center;padding:60px 48px}
+ .cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}
+ .casa .w{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:60px}
+ .gal .g{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .dep .l{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .hor .w{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .fixo{display:none}
+ footer{padding-bottom:40px}
+}
+@media(prefers-reduced-motion:reduce){.fixo{transition:none}}
+</style>
+</head>
+<body>
+<nav><b>OHKFÉ</b><a data-btn data-botao-topo href="#pedido">Montar pedido</a></nav>
+
+<header class="hero">
+ <div class="pic"><img src="img/hero.jpg" width="1086" height="760" alt="Latte na taça de vidro e pão tostado na tábua preta" fetchpriority="high"></div>
+ <div class="tx">
+  <p class="rot" style="color:var(--ouro);margin:0 0 14px" data-abre="0">Cafeteria · Sorocaba</p>
+  <h1 data-abre="1">Café na taça,<br><em>pão na tábua.</em></h1>
+  <p data-abre="2">Latte, café na xícara, salgados e pães tostados servidos em tábua preta. Escolha o que vai hoje e mande o pedido pelo WhatsApp.</p>
+  <div class="bt" data-abre="3" data-cta-topo>
+   <a class="btn" data-btn href="#pedido">Montar meu pedido</a>
+   <a class="btn v" data-btn href="#vitrine">Ver o cardápio</a>
+  </div>
+ </div>
+</header>
+<div class="faixa"><b>5,0</b> nota no Google · 252 avaliações</div>
+
+<section class="vit" id="vitrine">
+ <div class="w">
+  <p class="rot">Da vitrine</p>
+  <h2>O que sai da cozinha</h2>
+  <p class="sub">Seis jeitos de começar. Toque em pedir e a mensagem já vai pronta para o WhatsApp.</p>
+  <div class="cards">
+   <article class="card" data-entra="sobe"><div class="pic"><img src="img/hero.jpg" style="object-position:20% 50%" width="1086" height="760" alt="Latte em taça de vidro com colher dourada" loading="lazy"></div><div class="in"><p class="n">01</p><h3>Latte na taça</h3><p>Servido em taça de vidro, na bandeja de madeira, com colher dourada e um docinho ao lado.</p><a class="btn" data-btn data-item="o Latte na taça" href="#pedido">Pedir este</a></div></article>
+   <article class="card"><div class="pic"><img src="img/cafe.jpg" width="780" height="720" alt="Xícara de café com a marca OHKFÉ" loading="lazy" style="object-position:50% 20%"></div><div class="in"><p class="n">02</p><h3>Café na xícara OHKFÉ</h3><p>Café na xícara com a marca da casa, com um docinho no pires ao lado.</p><a class="btn" data-btn data-item="o Café na xícara" href="#pedido">Pedir este</a></div></article>
+   <article class="card"><div class="pic"><img src="img/gelado.jpg" width="720" height="530" alt="Bebida gelada em camadas com limão ao lado de pães tostados" loading="lazy" style="object-position:30% 70%"></div><div class="in"><p class="n">03</p><h3>Bebida gelada em camadas</h3><p>Copo com camadas de cor, gelo e limão na borda.</p><a class="btn" data-btn data-item="a Bebida gelada" href="#pedido">Pedir este</a></div></article>
+   <article class="card"><div class="pic"><img src="img/tostado.jpg" width="650" height="520" alt="Pães tostados na tábua preta" loading="lazy"></div><div class="in"><p class="n">04</p><h3>Pães tostados</h3><p>Pães abertos e tostados, servidos na tábua preta.</p><a class="btn" data-btn data-item="os Pães tostados" href="#pedido">Pedir este</a></div></article>
+   <article class="card"><div class="pic"><img src="img/salgados.jpg" width="920" height="490" alt="Salgados dourados em duas tábuas pretas" loading="lazy" style="object-position:50% 60%"></div><div class="in"><p class="n">05</p><h3>Salgados na tábua</h3><p>Salgados dourados, cada um na sua tábua preta.</p><a class="btn" data-btn data-item="os Salgados na tábua" href="#pedido">Pedir este</a></div></article>
+   <article class="card"><div class="pic"><img src="img/shake.jpg" width="620" height="1100" alt="Copo alto com shake rosa" loading="lazy" style="object-position:50% 38%"></div><div class="in"><p class="n">06</p><h3>Shake rosa</h3><p>Shake gelado em copo alto, na bandeja de madeira.</p><a class="btn" data-btn data-item="o Shake rosa" href="#pedido">Pedir este</a></div></article>
+  </div>
+ </div>
+</section>
+
+<section class="casa esc">
+ <div class="w">
+  <div data-entra="foto"><div class="pic" style="aspect-ratio:4/3.3"><img src="img/salao.jpg" width="1086" height="620" alt="Salão da OHKFÉ com letreiro amarelo na parede" loading="lazy"></div></div>
+  <div>
+   <p class="rot">A casa</p>
+   <h2>Letreiro amarelo, mesa de madeira</h2>
+   <p>Na OHKFÉ o café chega na bandeja de madeira e o pão na tábua preta. Quem já foi fala do ambiente aconchegante e do atendimento: a nota é 5,0 em 252 avaliações no Google.</p>
+   <p style="margin-top:14px">Dá para ficar no espaço ou levar o café.</p>
+  </div>
+ </div>
+</section>
+
+<div class="frase"><p data-palavras>Café com carinho, do primeiro bom dia até a despedida.</p></div>
+
+<section class="gal">
+ <div class="w">
+  <p class="rot">Na mesa</p>
+  <h2>Cada detalhe, de perto</h2>
+  <div class="g">
+   <div class="pic l"><img src="img/paes.jpg" width="1040" height="700" alt="Dois pães na tábua preta" loading="lazy"></div>
+   <div class="pic"><img src="img/mesa.jpg" width="760" height="720" alt="Mesa com coador de café e xícara de vidro" loading="lazy"></div>
+   <div class="pic"><img src="img/mesa2.jpg" width="700" height="670" alt="Prato com sanduíche e cardápio na mesa" loading="lazy"></div>
+   <div class="pic"><img src="img/latte.jpg" width="500" height="740" alt="Latte na taça com docinho" loading="lazy"></div>
+   <div class="pic"><img src="img/gelado.jpg" width="720" height="530" alt="Bebida gelada com limão" loading="lazy" style="object-position:20% 80%"></div>
+  </div>
+ </div>
+</section>
+
+<section class="dep esc">
+ <div class="w">
+  <p class="rot">No Google</p>
+  <h2>Quem deu 5 estrelas</h2>
+  <div class="l">
+   <blockquote data-entra="sobe"><div class="est">★★★★★</div>Adorei a experiência no Ohkfe! O ambiente é agradável e aconchegante, atendimento caloroso, café delicioso, tudo muito caprichado, desde a apresentação até os pequenos detalhes! Um lugar gostoso para fazer uma pausa, relaxar e aproveitar um momento especial. Com certeza, voltarei!<cite>Aline R. · no Google</cite></blockquote>
+   <blockquote><div class="est">★★★★★</div>Experiência deliciosa desde o "seja bem vindo" até o carinho da despedida.
+
+A equipe muito receptiva e atenciosa. Os pratos deliciosos e uns doces sensacionais.
+
+Super recomendado a passagem para aquele café no espaço ou para levar.<cite>Eduardo M. · no Google</cite></blockquote>
+   <blockquote><div class="est">★★★★★</div>O ambiente é super agradável, o atendimento foi impecável e os produtos estavam uma delícia, voltarei mais vezes!<cite>Espaço E. · no Google</cite></blockquote>
+  </div>
+ </div>
+</section>
+
+<section class="ped" id="pedido">
+ <div class="w">
+  <p class="rot">Seu pedido</p>
+  <h2>Monte o pedido</h2>
+  <p>Marque o que vai hoje. A mensagem se escreve sozinha.</p>
+  <form data-pedido="5515998022455" data-oi="Oi, OHKFÉ! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+   <fieldset><legend>O que vai hoje?</legend>
+    <label><input type="checkbox" value="Latte na taça">Latte na taça</label>
+    <label><input type="checkbox" value="Café na xícara">Café na xícara</label>
+    <label><input type="checkbox" value="Bebida gelada em camadas">Bebida gelada em camadas</label>
+    <label><input type="checkbox" value="Pães tostados">Pães tostados</label>
+    <label><input type="checkbox" value="Salgados na tábua">Salgados na tábua</label>
+    <label><input type="checkbox" value="Shake rosa">Shake rosa</label>
+   </fieldset>
+   <label for="det">Algum detalhe? (opcional)</label>
+   <input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+   <p data-msg aria-live="polite">Oi, OHKFÉ! Vim pelo site e quero fazer um pedido.</p>
+   <a class="btn" data-btn data-envia href="https://wa.me/5515998022455" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+  </form>
+ </div>
+</section>
+
+<section class="duv esc">
+ <div class="w">
+  <p class="rot">Dúvidas</p>
+  <h2>Antes de pedir</h2>
+  <div class="l">
+   <details><summary>Como faço o pedido?</summary><p>Marque os itens em "Monte o pedido" e toque em enviar. A conversa abre no WhatsApp da OHKFÉ com a mensagem pronta.</p></details>
+   <details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa. Pergunte no WhatsApp.</p></details>
+   <details><summary>Posso ficar no espaço?</summary><p>Sim. Quem já foi conta que dá para tomar o café no espaço ou levar.</p></details>
+   <details><summary>Que dias e horas vocês abrem?</summary><p>De segunda a sábado, das 8h às 19h. Domingo fechado.</p></details>
+   <details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+   <details><summary>Onde fica?</summary><p>Av. Edward Fru Fru Marciano da Silva, 327, Jardim São Guilherme, Sorocaba - SP.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="hor">
+ <div class="w">
+  <div>
+   <p class="rot">Horário</p>
+   <h2>Abre cedo, fecha no fim da tarde</h2>
+   <table>
+    <tr><td>Segunda a sexta</td><td>8h às 19h</td></tr>
+    <tr><td>Sábado</td><td>8h às 19h</td></tr>
+    <tr class="fc"><td>Domingo</td><td>Fechado</td></tr>
+   </table>
+  </div>
+  <div>
+   <p class="rot">Endereço</p>
+   <address>Av. Edward Fru Fru Marciano da Silva, 327<br>Jardim São Guilherme · Sorocaba - SP<br>CEP 18074-621</address>
+   <div class="pic" style="aspect-ratio:4/3;border:2px solid var(--noite);margin-bottom:24px"><img src="img/fachada.jpg" width="1200" height="1029" alt="Fachada da OHKFÉ com letreiro preto e amarelo" loading="lazy" style="object-position:50% 70%"></div>
+   <a class="btn" data-btn href="https://wa.me/5515998022455" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+  </div>
+ </div>
+</section>
+
+<footer><b>OHKFÉ</b>Cafeteria · Sorocaba - SP · (15) 99802-2455</footer>
+<a class="fixo" id="fixo" data-btn href="#pedido">Montar meu pedido</a>
+<script src="kit.js" defer></script>
+<script>
+(function(){var f=document.getElementById('fixo');function s(){f.classList.toggle('on',window.scrollY>700)}addEventListener('scroll',s,{passive:true});s();
+document.querySelectorAll('[data-item]').forEach(function(a){a.addEventListener('click',function(){var v=a.getAttribute('data-item').replace(/^(o|a|os|as) /,'');document.querySelectorAll('.ped fieldset input').forEach(function(i){if(i.value.toLowerCase().indexOf(v.toLowerCase().slice(0,8))===0){i.checked=true;i.dispatchEvent(new Event('change',{bubbles:true}))}})})})})();
+</script>
+<!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body>
+</html>
